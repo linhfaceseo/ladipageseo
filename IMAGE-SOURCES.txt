@@ -1,0 +1,43 @@
+FACESEO LANDING PAGE – IMAGE SOURCES
+====================================
+
+Các ảnh dưới đây đã được tải về dự án, chuyển sang WebP, cắt theo bố cục và tối ưu dung lượng.
+Không có ảnh nào được hotlink trong index.html.
+
+1) assets/images/hero.webp
+   Tác giả: Kampus Production
+   Trang nguồn: https://www.pexels.com/photo/photograph-of-people-s-hands-pointing-to-a-laptop-with-charts-6248987/
+   Tệp gốc: https://images.pexels.com/photos/6248987/pexels-photo-6248987.jpeg
+   Giấy phép: Pexels License – free to use
+   Xử lý: crop, resize, giảm nhẹ độ bão hòa, nén WebP.
+
+2) assets/images/seo-workshop.webp
+   Tác giả: fauxels
+   Trang nguồn: https://www.pexels.com/photo/photo-of-person-using-laptop-3183185/
+   Tệp gốc: https://images.pexels.com/photos/3183185/pexels-photo-3183185.jpeg
+   Giấy phép: Pexels License – free to use
+   Xử lý: crop dọc, resize, giảm nhẹ độ bão hòa, nén WebP.
+
+3) assets/images/seo-analytics.webp
+   Tác giả: Василь Вовк
+   Trang nguồn: https://www.pexels.com/photo/laptop-with-graphic-illustration-on-screen-in-office-4405384/
+   Tệp gốc: https://images.pexels.com/photos/4405384/pexels-photo-4405384.jpeg
+   Giấy phép: Pexels License – free to use
+   Xử lý: crop 4:3, resize, nén WebP.
+
+4) assets/images/digital-skills.webp
+   Tác giả: Hasnain Ayaz
+   Trang nguồn: https://unsplash.com/photos/K_00pB2WT9Y
+   Tệp tải: https://unsplash.com/photos/K_00pB2WT9Y/download?force=true
+   Giấy phép: Unsplash License – free to use
+   Xử lý: crop dọc, resize, giảm nhẹ độ bão hòa, nén WebP.
+
+5) assets/images/logo.webp và favicon.png
+   Nguồn: Logo FACESEO do chủ website cung cấp trong cuộc trò chuyện.
+   Xử lý: loại bỏ khoảng trắng thừa, resize và tối ưu. Không thay đổi biểu tượng, chữ hoặc màu nhận diện.
+
+6) assets/images/og-cover.webp
+   Nguồn ảnh nền: ảnh số 1 (Kampus Production / Pexels).
+   Xử lý: crop tỷ lệ Open Graph 1200x630 và phủ gradient tối để sử dụng khi chia sẻ.
+
+Lưu ý: Luôn kiểm tra lại điều khoản giấy phép tại trang nguồn trước khi sử dụng cho chiến dịch thương mại quy mô lớn.
